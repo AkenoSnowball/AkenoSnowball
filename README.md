@@ -40,5 +40,5 @@ Web developer based in Granada, Spain. Focused on backend logic, relational data
 
 ### Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://https://linkedin.com/in/juan-pablo-ospina-akenosnowball/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ospinacrespox@gmail.com)
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/juan-pablo-ospina-akenosnowball/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ospinacrespoj@gmail.com)
